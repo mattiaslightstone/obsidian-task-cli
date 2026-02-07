@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "baseUrl": "obsidian-tasks/src",
+    "paths": {
+      "obsidian": ["../../src/obsidian-shim"],
+      "obsidian-typings": ["../../src/obsidian-shim"],
+      "obsidian-typings/implementations": ["../../src/obsidian-shim"]
+    },
+    "types": ["node"],
+    "lib": ["ES2020", "DOM"],
+    "skipLibCheck": true,
+    "declaration": false,
+    "sourceMap": true
+  },
+  "include": [
+    "src/**/*",
+    "obsidian-tasks/src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "obsidian-tasks/src/Renderer/**",
+    "obsidian-tasks/src/Obsidian/InlineRenderer.ts",
+    "obsidian-tasks/src/Obsidian/LivePreviewExtension.ts",
+    "obsidian-tasks/src/Obsidian/TaskModal.ts",
+    "obsidian-tasks/src/Obsidian/OptionsModal.ts",
+    "obsidian-tasks/src/Obsidian/File.ts",
+    "obsidian-tasks/src/Obsidian/TasksEvents.ts",
+    "obsidian-tasks/src/Commands/**",
+    "obsidian-tasks/src/Api/**",
+    "obsidian-tasks/src/ui/**",
+    "obsidian-tasks/src/Suggestor/EditorSuggestorPopup.ts",
+    "obsidian-tasks/src/Config/SettingsTab.ts",
+    "obsidian-tasks/src/Config/CustomStatusModal.ts",
+    "obsidian-tasks/src/Config/PresetsSettingsUI.ts",
+    "obsidian-tasks/src/main.ts"
+  ]
+}

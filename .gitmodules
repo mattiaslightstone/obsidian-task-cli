@@ -1,0 +1,3 @@
+[submodule "obsidian-tasks"]
+	path = obsidian-tasks
+	url = git@github.com:obsidian-tasks-group/obsidian-tasks.git

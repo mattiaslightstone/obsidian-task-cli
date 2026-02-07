@@ -1,0 +1,31 @@
+{
+  "name": "tasks-cli",
+  "version": "0.1.0",
+  "description": "CLI tool to query Obsidian Tasks from the filesystem",
+  "main": "dist/cli.js",
+  "bin": {
+    "tasks-cli": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "async-mutex": "^0.5.0",
+    "boon-js": "^2.0.5",
+    "chrono-node": "2.3.9",
+    "eventemitter2": "^6.4.5",
+    "gray-matter": "^4.0.3",
+    "i18next": "^24.2.1",
+    "moment": "^2.29.4",
+    "mustache": "^4.2.0",
+    "mustache-validator": "^0.2.0",
+    "rrule": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/mustache": "^4.2.6",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.0.4"
+  }
+}
